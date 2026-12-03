@@ -1,0 +1,14 @@
+# Dependencies & Build-Ausgaben
+node_modules/
+dist/
+
+# Secrets & Logs
+.env
+.env.*
+*.log
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

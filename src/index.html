@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Angebote & Rechnungen</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="sidebar-brand">
+          <div class="sidebar-mark" id="sidebar-company-mark">AR</div>
+          <div class="sidebar-brand-text">
+            <strong id="sidebar-company-name">Angebote & Rechnungen</strong>
+            <span id="sidebar-company-sub">Fakturierung</span>
+          </div>
+        </div>
+
+        <div class="sidebar-cta">
+          <button class="btn btn-primary btn-block" id="sidebar-new-invoice">
+            <span class="btn-icon" data-icon="plus"></span>
+            Neue Rechnung
+          </button>
+        </div>
+
+        <nav class="sidebar-nav" aria-label="Hauptnavigation">
+          <button class="nav-item is-active" data-nav="home">
+            <span class="nav-icon" data-icon="dashboard"></span>
+            <span>Übersicht</span>
+          </button>
+          <button class="nav-item" data-nav="invoices">
+            <span class="nav-icon" data-icon="fileText"></span>
+            <span>Belege</span>
+            <span class="nav-badge" id="nav-badge-open" hidden>0</span>
+          </button>
+          <button class="nav-item" data-nav="editor">
+            <span class="nav-icon" data-icon="filePlus"></span>
+            <span>Beleg-Editor</span>
+          </button>
+          <button class="nav-item" data-nav="customers">
+            <span class="nav-icon" data-icon="users"></span>
+            <span>Kunden</span>
+          </button>
+          <button class="nav-item" data-nav="products">
+            <span class="nav-icon" data-icon="package"></span>
+            <span>Leistungen</span>
+          </button>
+        </nav>
+
+        <div class="sidebar-footer">
+          <button class="nav-item" data-nav="settings">
+            <span class="nav-icon" data-icon="settings"></span>
+            <span>Einstellungen</span>
+          </button>
+        </div>
+      </aside>
+
+      <div class="main-column">
+        <header class="topbar">
+          <div class="topbar-left">
+            <h1 id="page-title">Übersicht</h1>
+            <span class="topbar-meta" id="page-subtitle"></span>
+          </div>
+          <div class="topbar-actions" id="topbar-actions"></div>
+        </header>
+
+        <main class="content-scroll">
+          <div id="app" class="content-inner"></div>
+        </main>
+      </div>
+    </div>
+
+    <div id="modal-root" class="modal-backdrop" hidden></div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="./icons.js"></script>
+    <script src="./renderer.js"></script>
+  </body>
+</html>
